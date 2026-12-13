@@ -1,55 +1,67 @@
-# <image src="https://hooskai.top/images/font-preview.png" width="30%"></image>
+# Hooskai Chamfered Square
 
-哈喽啊，我是斯凯。
-这个字体字如其名，这是我画的一个被削了角、方方的字体，没什么好介绍的。
+<img src="https://hooskai.top/images/font-preview.png" alt="Hooskai Chamfered Square" width="30%">
 
-Hey there, I'm Husky.
-This font, as the name suggests, is a square-shaped font with chamfered edges that I designed.
-There's not much else to say about it.
+[简体中文](#zh-cn) · [English](#en) · [Русский](#ru)
 
-Привет, я Хускай.
-Этот шрифт, как и говорит его название, является квадратным шрифтом с скошенными углами, который я разработал.
-Больше особенностей нет для описания. (Этот текст был переведен с помощью ChatGPT.)
+<a name="zh-cn"></a>
 
-## 可变字体预览 / Variable font preview
+## 简体中文
 
-[在线试排 / Try it online](https://hooskai.top/fonts/hcs-variable/) · [下载可变 TTF / Download variable TTF](variable/HooskaiChamferedSquare-Variable.ttf?raw=true) · [SIL Open Font License 1.1](license.txt)
+哈喽啊，我是斯凯。这是我画的一款方方正正、边角被削掉一块的字体。
 
-这版支持 `wght` 100–900，包含西里尔字母、方形数字、零的备选字形和自适应冒号。可变版是独立预览，原有 Regular 下载不变。
+### 下载与试排
 
-This separate preview includes a 100–900 `wght` axis, Cyrillic, square numerals, alternate zeros, and an adaptive colon. The original Regular downloads remain unchanged.
+- [Regular 原版（v1.1）](https://github.com/SiberiaHusky/Hooskai-Chamfered-Square/releases/tag/1.1) · [所有版本](https://github.com/SiberiaHusky/Hooskai-Chamfered-Square/releases)
+- [可变字体 TTF](variable/HooskaiChamferedSquare-Variable.ttf?raw=true) · [在线试排](https://hooskai.top/fonts/hcs-variable/) · [SIL 开源字体许可证 1.1](license.txt)
 
-- 原字体与字形设计：胡斯凯；可变字形制作：ChatGPT（Dot）。
-- Original typeface and glyph design: Hooskai. Variable glyphs by ChatGPT (Dot).
+可变预览支持 `wght` 100–900，包含 110 个西里尔字符、方形数字、零的备选字形、自适应冒号，以及把西里尔小写 `к` 显示为拉丁 `k` 字形的选项。它不替代原版 Regular。Regular 覆盖基本拉丁字母、部分扩展拉丁字母和西里尔字母。
 
-# <image src="https://hooskai.top/images/font-supported.png" width="25%"></image>
-目前已支援（Unicode）：基本拉丁字母、部分拉丁字母补充-1、部分拉丁字母补充-A、部分拉丁字母补充-B、大部分西里尔字母。
+**原字体与字形设计：胡斯凯；可变字形制作：ChatGPT（Dot）。**
 
-Currently supported (Unicode): Basic Latin, some Latin 1 Supplement, some Latin Extended-A, some Latin Extended-B, and some Cyrillic.
+有问题欢迎到 [Issues](https://github.com/SiberiaHusky/Hooskai-Chamfered-Square/issues) 提交。看到有人用 HCS，也欢迎告诉我 ❤️
 
-В настоящее время поддерживаются (Unicode): основные латинские буквы, некоторые буквы дополнения Латиница 1, некоторые буквы дополнения Латиница-А, некоторые буквы дополнения Латиница-Б и некоторые кириллические буквы.
+<a name="en"></a>
 
+## English
 
-# <image src="https://hooskai.top/images/font-question.png" width="20%"></image>
-如果有问题请到 "Issues" 提交。
+Hi, I’m Husky. I drew this square typeface with the corners cut off, just like the name says.
 
-If you have any questions, please submit them on the "Issues" section.
+### Downloads and specimen
 
-Если у вас есть вопросы, пожалуйста, отправьте их в разделе "Issues".
+- [Original Regular (v1.1)](https://github.com/SiberiaHusky/Hooskai-Chamfered-Square/releases/tag/1.1) · [All releases](https://github.com/SiberiaHusky/Hooskai-Chamfered-Square/releases)
+- [Variable font TTF](variable/HooskaiChamferedSquare-Variable.ttf?raw=true) · [Try it online](https://hooskai.top/fonts/hcs-variable/) · [SIL Open Font License 1.1](license.txt)
 
+The variable preview has a 100–900 `wght` axis, 110 Cyrillic characters, square numerals, alternate zeros, an adaptive colon, and an option to display Cyrillic lowercase `к` with the Latin `k` glyph. It does not replace the original Regular, which covers Basic Latin and parts of Extended Latin and Cyrillic.
 
-# Support me
-<a href="https://ko-fi.com/hooskai" target="_black">Ko-Fi</a>
+**Original typeface and glyph design: Hooskai. Variable glyphs by ChatGPT (Dot).**
 
-<a href="https://afdian.com/a/hooskai" target="_blank">爱发电 Afdian</a>
+Questions or bugs? Open an [issue](https://github.com/SiberiaHusky/Hooskai-Chamfered-Square/issues). If you use HCS or spot it somewhere, I’d love to hear about it ❤️
 
-# Users of HCS
-If you use HCS, please let me know and I will be very happy❤️.
+<a name="ru"></a>
 
-<a href="https://furdevs.cn/" target="_blank">FurDevsCN</a>
+## Русский
 
-<a href="https://algebuckina-design.au/" target="_blank">Algebuckina Design</a>
+Привет, я Хускай. Я нарисовал квадратный шрифт со скошенными углами. Название говорит само за себя.
 
-<a href="https://ucsbattle.ru/" target="_blank">Ural Cybersecurity Festival 2026</a>
+### Скачать и попробовать
 
-<a href="https://shawnfelix.github.io/" target="_blank">Phelix Keyboards</a>
+- [Оригинальное начертание Regular (v1.1)](https://github.com/SiberiaHusky/Hooskai-Chamfered-Square/releases/tag/1.1) · [Все выпуски](https://github.com/SiberiaHusky/Hooskai-Chamfered-Square/releases)
+- [Вариативный шрифт (TTF)](variable/HooskaiChamferedSquare-Variable.ttf?raw=true) · [Попробовать онлайн](https://hooskai.top/fonts/hcs-variable/) · [Лицензия SIL Open Font License 1.1](license.txt)
+
+В предварительной версии ось насыщенности `wght` меняется от 100 до 900. В ней есть 110 кириллических символов, квадратные цифры, варианты нуля, адаптивное двоеточие и возможность отображать строчную кириллическую `к` глифом латинской `k`. Эта версия не заменяет оригинальное начертание Regular, в котором есть базовая латиница, часть расширенной латиницы и кириллица.
+
+**Дизайн оригинального шрифта и глифов: Хускай (Hooskai). Вариативные глифы: ChatGPT (Dot).**
+
+О вопросах и ошибках можно написать в разделе [Issues](https://github.com/SiberiaHusky/Hooskai-Chamfered-Square/issues). Если вы используете HCS или где-то его встретили, буду рад об этом узнать ❤️
+
+## 支持作者 / Support / Поддержка
+
+[Ko-fi](https://ko-fi.com/hooskai) · [爱发电 / Afdian](https://afdian.com/a/hooskai)
+
+## HCS 使用案例 / Who uses HCS / Где используется HCS
+
+- [FurDevsCN](https://furdevs.cn/)
+- [Algebuckina Design](https://algebuckina-design.au/)
+- [Ural Cybersecurity Festival 2026](https://ucsbattle.ru/)
+- [Phelix Keyboards](https://shawnfelix.github.io/)
