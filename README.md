@@ -38,3 +38,7 @@ If you use HCS, please let me know and I will be very happy❤️.
 <a href="https://furdevs.cn/" target="_blank">FurDevsCN</a>
 
 <a href="https://algebuckina-design.au/" target="_blank">Algebuckina Design</a>
+
+<a href="https://ucsbattle.ru/" target="_blank">Ural Cybersecurity Festival 2026</a>
+
+<a href="https://shawnfelix.github.io/" target="_blank">Phelix Keyboards</a>
