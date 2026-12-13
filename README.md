@@ -11,6 +11,17 @@ There's not much else to say about it.
 Этот шрифт, как и говорит его название, является квадратным шрифтом с скошенными углами, который я разработал.
 Больше особенностей нет для описания. (Этот текст был переведен с помощью ChatGPT.)
 
+## 可变字体预览 / Variable font preview
+
+[在线试排 / Try it online](https://hooskai.top/fonts/hcs-variable/) · [下载可变 TTF / Download variable TTF](variable/HooskaiChamferedSquare-Variable.ttf?raw=true) · [SIL Open Font License 1.1](license.txt)
+
+这版支持 `wght` 100–900，包含西里尔字母、方形数字、零的备选字形和自适应冒号。可变版是独立预览，原有 Regular 下载不变。
+
+This separate preview includes a 100–900 `wght` axis, Cyrillic, square numerals, alternate zeros, and an adaptive colon. The original Regular downloads remain unchanged.
+
+- 原字体与字形设计：胡斯凯；可变字形制作：ChatGPT（Dot）。
+- Original typeface and glyph design: Hooskai. Variable glyphs by ChatGPT (Dot).
+
 # <image src="https://hooskai.top/images/font-supported.png" width="25%"></image>
 目前已支援（Unicode）：基本拉丁字母、部分拉丁字母补充-1、部分拉丁字母补充-A、部分拉丁字母补充-B、大部分西里尔字母。
 
