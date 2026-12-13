@@ -1,16 +1,15 @@
-# Hooskai Chamfered Square
+# ![Hooskai Chamfered Square](docs/readme/title.svg)
 
-<img src="https://hooskai.top/images/font-preview.png" alt="Hooskai Chamfered Square" width="30%">
 
-[简体中文](#zh-cn) · [English](#en) · [Русский](#ru)
+[简体中文](#zh-cn) · [English](#en) · [Русский](#ru) · [宣传海报 / Poster / Плакат](#poster)
 
 <a name="zh-cn"></a>
 
-## 简体中文
+## ![简体中文](docs/readme/zh-cn.svg)
 
 哈喽啊，我是斯凯。这是我画的一款方方正正、边角被削掉一块的字体。
 
-### 下载与试排
+### ![下载与试排](docs/readme/downloads-zh.svg)
 
 - [Regular 原版（v1.1）](https://github.com/SiberiaHusky/Hooskai-Chamfered-Square/releases/tag/1.1) · [所有版本](https://github.com/SiberiaHusky/Hooskai-Chamfered-Square/releases)
 - [可变字体 TTF](variable/HooskaiChamferedSquare-Variable.ttf?raw=true) · [在线试排](https://hooskai.top/fonts/hcs-variable/) · [SIL 开源字体许可证 1.1](license.txt)
@@ -23,11 +22,11 @@
 
 <a name="en"></a>
 
-## English
+## ![English](docs/readme/en.svg)
 
 Hi, I’m Husky. I drew this square typeface with the corners cut off, just like the name says.
 
-### Downloads and specimen
+### ![Downloads and specimen](docs/readme/downloads-en.svg)
 
 - [Original Regular (v1.1)](https://github.com/SiberiaHusky/Hooskai-Chamfered-Square/releases/tag/1.1) · [All releases](https://github.com/SiberiaHusky/Hooskai-Chamfered-Square/releases)
 - [Variable font TTF](variable/HooskaiChamferedSquare-Variable.ttf?raw=true) · [Try it online](https://hooskai.top/fonts/hcs-variable/) · [SIL Open Font License 1.1](license.txt)
@@ -40,11 +39,11 @@ Questions or bugs? Open an [issue](https://github.com/SiberiaHusky/Hooskai-Chamf
 
 <a name="ru"></a>
 
-## Русский
+## ![Русский](docs/readme/ru.svg)
 
 Привет, я Хускай. Я нарисовал квадратный шрифт со скошенными углами. Название говорит само за себя.
 
-### Скачать и попробовать
+### ![Скачать и попробовать](docs/readme/downloads-ru.svg)
 
 - [Оригинальное начертание Regular (v1.1)](https://github.com/SiberiaHusky/Hooskai-Chamfered-Square/releases/tag/1.1) · [Все выпуски](https://github.com/SiberiaHusky/Hooskai-Chamfered-Square/releases)
 - [Вариативный шрифт (TTF)](variable/HooskaiChamferedSquare-Variable.ttf?raw=true) · [Попробовать онлайн](https://hooskai.top/fonts/hcs-variable/) · [Лицензия SIL Open Font License 1.1](license.txt)
@@ -55,13 +54,19 @@ Questions or bugs? Open an [issue](https://github.com/SiberiaHusky/Hooskai-Chamf
 
 О вопросах и ошибках можно написать в разделе [Issues](https://github.com/SiberiaHusky/Hooskai-Chamfered-Square/issues). Если вы используете HCS или где-то его встретили, буду рад об этом узнать ❤️
 
-## 支持作者 / Support / Поддержка
+## ![支持作者 / Support / Поддержка](docs/readme/support.svg)
 
 [Ko-fi](https://ko-fi.com/hooskai) · [爱发电 / Afdian](https://afdian.com/a/hooskai)
 
-## HCS 使用案例 / Who uses HCS / Где используется HCS
+## ![HCS 使用案例 / Who uses HCS / Где используется HCS](docs/readme/users.svg)
 
 - [FurDevsCN](https://furdevs.cn/)
 - [Algebuckina Design](https://algebuckina-design.au/)
 - [Ural Cybersecurity Festival 2026](https://ucsbattle.ru/)
 - [Phelix Keyboards](https://shawnfelix.github.io/)
+
+<a name="poster"></a>
+
+## ![宣传海报 / Poster / Плакат](docs/readme/poster.svg)
+
+<a href="docs/readme/HCS-Orbital-Type-Lab-Regular.webp"><img src="docs/readme/HCS-Orbital-Type-Lab-Regular.webp" alt="HCS Orbital Type Lab: retro space-flight poster with a Regular-weight headline and 100, 400, 900 specimens" width="620"></a>
