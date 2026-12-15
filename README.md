@@ -77,6 +77,7 @@ Questions or bugs? Open an [issue](https://github.com/SiberiaHusky/Hooskai-Chamf
 - [Ural Cybersecurity Festival 2026](https://ucsbattle.ru/)
 - [Phelix Keyboards](https://shawnfelix.github.io/)
 - [ghost-of-barbiter](https://github.com/AuthourAkson/ghost-of-barbiter) · 《明日方舟》同人网页 / Arknights fan site / фан-сайт по Arknights
+- [Space is feodal](https://github.com/deepstalker/spacefeodal) · 太空游戏的界面标题 / Space game UI title / заголовок интерфейса космической игры
 
 <a name="poster"></a>
 
