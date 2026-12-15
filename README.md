@@ -76,6 +76,7 @@ Questions or bugs? Open an [issue](https://github.com/SiberiaHusky/Hooskai-Chamf
 - [Algebuckina Design](https://algebuckina-design.au/)
 - [Ural Cybersecurity Festival 2026](https://ucsbattle.ru/)
 - [Phelix Keyboards](https://shawnfelix.github.io/)
+- [ghost-of-barbiter](https://github.com/AuthourAkson/ghost-of-barbiter) · 《明日方舟》同人网页 / Arknights fan site / фан-сайт по Arknights
 
 <a name="poster"></a>
 
